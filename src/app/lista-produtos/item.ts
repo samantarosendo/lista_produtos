@@ -4,6 +4,8 @@ export class Item{
     valorUnitario?: number
     statusItem: boolean = false
 
+    
+
     /*CONSTRUTOR DA CLASSE!!!
     constructor(descricaoProduto: string, valorUnitario: number){
         this.descricaoProduto=descricaoProduto

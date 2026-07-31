@@ -24,6 +24,8 @@ export class ListaProdutos {
     item.descricaoProduto = this.descricao_produto
     item.valorUnitario = this.valor_unitario
 
+    
+
 
     //ADICIONANDO OBJETO item AO ARRAY listaItens
     this.listaItens.push(item)

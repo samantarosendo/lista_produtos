@@ -16,7 +16,7 @@
 
     <div id="div-lista">
         @for(elem of listaItens; track elem.idProduto){
-        <div class="div-item"> {{elem.idProduto}} - {{elem.descricaoProduto}} - R$ {{elem.valorUnitario}} </div>
+            <div class="div-item"> {{elem.idProduto}} - {{elem.descricaoProduto}} - R$ {{elem.valorUnitario}} </div>
         }@empty {
             <div class="div-item"> NENHUM ITEM ADICIONADO!!!</div>
         }
